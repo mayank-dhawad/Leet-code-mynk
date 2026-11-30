@@ -80,10 +80,12 @@
 ## Design
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0232-implement-queue-using-stacks) |
 | [0641-design-circular-deque](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0641-design-circular-deque) |
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0232-implement-queue-using-stacks) |
 | [0641-design-circular-deque](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0641-design-circular-deque) |
 ## Divide and Conquer
 |  |
@@ -109,6 +111,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0020-valid-parentheses) |
+| [0232-implement-queue-using-stacks](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0232-implement-queue-using-stacks) |
 ## Bracket Sequences
 |  |
 | ------- |

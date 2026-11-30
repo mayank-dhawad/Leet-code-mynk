@@ -71,6 +71,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0344-reverse-string) |
 ## Linked List
 |  |
@@ -104,4 +105,12 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->

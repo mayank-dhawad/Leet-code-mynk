@@ -13,6 +13,7 @@
 | [0088-merge-sorted-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0414-third-maximum-number) |
+| [0641-design-circular-deque](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
@@ -66,4 +67,16 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0344-reverse-string) |
+## Linked List
+|  |
+| ------- |
+| [0641-design-circular-deque](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0641-design-circular-deque) |
+## Design
+|  |
+| ------- |
+| [0641-design-circular-deque](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0641-design-circular-deque) |
+## Queue
+|  |
+| ------- |
+| [0641-design-circular-deque](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0641-design-circular-deque) |
 <!---LeetCode Topics End-->

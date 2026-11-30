@@ -16,6 +16,7 @@
 | [0641-design-circular-deque](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
 | [1480-running-sum-of-1d-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1480-running-sum-of-1d-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -31,6 +32,7 @@
 | [0088-merge-sorted-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0414-third-maximum-number) |
+| [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Hash Table
@@ -50,6 +52,7 @@
 ## Counting Sort
 |  |
 | ------- |
+| [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
 ## Bubble Sort
 |  |
@@ -79,4 +82,24 @@
 |  |
 | ------- |
 | [0641-design-circular-deque](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0641-design-circular-deque) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->

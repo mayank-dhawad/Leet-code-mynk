@@ -21,6 +21,7 @@
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1480-running-sum-of-1d-array) |
+| [1929-concatenation-of-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2733-neither-minimum-nor-maximum](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2733-neither-minimum-nor-maximum) |
 ## Two Pointers
@@ -127,4 +128,8 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0933-number-of-recent-calls) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->

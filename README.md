@@ -15,6 +15,7 @@
 | [0414-third-maximum-number](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0414-third-maximum-number) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
+| [1480-running-sum-of-1d-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1480-running-sum-of-1d-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Two Pointers
 |  |
@@ -54,4 +55,8 @@
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0374-guess-number-higher-or-lower) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->

@@ -20,6 +20,7 @@
 | [0744-find-smallest-letter-greater-than-target](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1122-relative-sort-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1929-concatenation-of-array) |
@@ -39,6 +40,7 @@
 | [0414-third-maximum-number](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1122-relative-sort-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2733-neither-minimum-nor-maximum](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2733-neither-minimum-nor-maximum) |
 ## Hash Table
@@ -46,6 +48,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0001-two-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0349-intersection-of-two-arrays) |
+| [1122-relative-sort-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1122-relative-sort-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -61,10 +64,12 @@
 | ------- |
 | [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1122-relative-sort-array) |
 ## Interactive
 |  |
 | ------- |
@@ -134,4 +139,8 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1929-concatenation-of-array) |
+## Quicksort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->

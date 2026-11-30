@@ -20,6 +20,7 @@
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
 | [1480-running-sum-of-1d-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1480-running-sum-of-1d-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2733-neither-minimum-nor-maximum](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2733-neither-minimum-nor-maximum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -35,6 +36,7 @@
 | [0912-sort-an-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1051-height-checker) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2733-neither-minimum-nor-maximum](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2733-neither-minimum-nor-maximum) |
 ## Hash Table
 |  |
 | ------- |

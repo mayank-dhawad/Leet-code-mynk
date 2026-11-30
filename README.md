@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0009-palindrome-number) |
+| [0441-arranging-coins](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0441-arranging-coins) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Array
 |  |
@@ -51,6 +52,7 @@
 | [0035-search-insert-position](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0035-search-insert-position) |
 | [0349-intersection-of-two-arrays](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0349-intersection-of-two-arrays) |
 | [0374-guess-number-higher-or-lower](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0374-guess-number-higher-or-lower) |
+| [0441-arranging-coins](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mayank-dhawad/Leet-code-mynk/tree/master/2089-find-target-indices-after-sorting-array) |
